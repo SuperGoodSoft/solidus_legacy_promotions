@@ -21,6 +21,7 @@ require "spree/testing_support/partial_double_verification"
 require "spree/testing_support/silence_deprecations"
 require "spree/testing_support/preferences"
 require "spree/deprecator"
+require "spree/core/version"
 require "spree/config"
 
 require "solidus_legacy_promotions"
