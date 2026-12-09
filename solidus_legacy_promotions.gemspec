@@ -45,5 +45,6 @@ Gem::Specification.new do |s|
   s.add_development_dependency "selenium-webdriver"
   s.add_development_dependency "simplecov"
   s.add_development_dependency "simplecov-cobertura"
+  s.add_development_dependency "tailwindcss-rails", "~> 3.0"
   s.add_development_dependency "yard"
 end
