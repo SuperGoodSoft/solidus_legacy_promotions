@@ -5,6 +5,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
 branch = ENV.fetch('SOLIDUS_BRANCH', 'main')
 gem 'solidus', github: 'solidusio/solidus', branch: branch
+gem 'solidus_admin', github: 'solidusio/solidus', branch: branch
 
 gem 'solidus_frontend', github: 'solidusio/solidus_frontend', branch: branch
 
